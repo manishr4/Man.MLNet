@@ -3,7 +3,7 @@ using Man_MLNet;
 
 SentimentModel.ModelInput sampleData = new SentimentModel.ModelInput()
 {
-    Col0 = @"This place is not good.",
+    Col0 = @"This place is pathetic",
     //Col0 = @"This place is pathetic.", //fails with this case
 };
 
